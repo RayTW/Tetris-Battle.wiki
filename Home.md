@@ -1,1 +1,1 @@
-![](http://photo.xuite.net/ray00000test/4790492/5.jpg)
+<http://photo.xuite.net/ray00000test/4790492/5.jpg>
